@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: raw
+    database: INSTACART_DW
+    schema: RAW
+    tables:
+      - name: orders
+        columns:
+          - name: order_id
+            tests:
+              - not_null
+              - unique
+
+      - name: products
+        columns:
+          - name: product_id
+            tests:
+              - not_null
+              - unique
+
+      - name: order_products_prior
+      - name: order_products_train
+      - name: aisles
+      - name: departments
